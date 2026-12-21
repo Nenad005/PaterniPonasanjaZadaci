@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project name="PaterniVezbanje" default="compile" basedir=".">
+    <description>Samostalni Ant build; svaki zadatak ima svoj main.</description>
+    <property file="nbproject/project.properties"/>
+
+    <target name="compile">
+        <mkdir dir="${build.classes.dir}"/>
+        <javac srcdir="${src.dir}" destdir="${build.classes.dir}"
+               source="${javac.source}" target="${javac.target}"
+               encoding="${source.encoding}" includeantruntime="false"/>
+    </target>
+
+    <target name="compile-single">
+        <fail unless="javac.includes" message="Izaberi Client.java i Run File."/>
+        <mkdir dir="${build.classes.dir}"/>
+        <javac srcdir="${src.dir}" destdir="${build.classes.dir}"
+               includes="${javac.includes}"
+               source="${javac.source}" target="${javac.target}"
+               encoding="${source.encoding}" includeantruntime="false"/>
+    </target>
+
+    <target name="run-single" depends="compile-single">
+        <fail unless="run.class" message="Izaberi Client.java i Run File."/>
+        <java classname="${run.class}" fork="true" failonerror="true">
+            <classpath path="${run.classpath}"/>
+        </java>
+    </target>
+
+    <target name="run" depends="compile">
+        <java classname="${main.class}" fork="true" failonerror="true">
+            <classpath path="${run.classpath}"/>
+        </java>
+    </target>
+
+    <target name="jar" depends="compile">
+        <mkdir dir="${dist.dir}"/>
+        <jar destfile="${dist.jar}" basedir="${build.classes.dir}"/>
+    </target>
+
+    <target name="clean">
+        <delete dir="${build.dir}"/>
+        <delete dir="${dist.dir}"/>
+    </target>
+
+    <target name="javadoc">
+        <mkdir dir="${dist.javadoc.dir}"/>
+        <javadoc sourcepath="${src.dir}" destdir="${dist.javadoc.dir}"
+                 encoding="${source.encoding}" failonerror="false">
+            <fileset dir="${src.dir}" includes="**/*.java"/>
+        </javadoc>
+    </target>
+</project>
