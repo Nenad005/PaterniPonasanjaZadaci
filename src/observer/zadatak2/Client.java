@@ -32,7 +32,7 @@ public class Client {
         komisija.dodaj(javaTim);
         komisija.dodaj(vbTim);
         komisija.postaviDatum("20.12.");
-        ...
+        komisija.izbaci(vbTim);
         komisija.postaviDatum("28.12.");
         System.out.println("VB pamti: " + vbTim.vratiZapamceniDatum());
     }
@@ -51,7 +51,7 @@ class Komisija {
     }
 
     void izbaci(Observer observer) {
-        ...
+        posmatraci.remove(observer);
     }
 
     String vratiDatum() {
@@ -59,9 +59,9 @@ class Komisija {
     }
 
     void postaviDatum(String datum) {
-        ...
+        this.datum = datum;
         for (Observer observer : posmatraci) {
-            ...
+            observer.azuriraj();
         }
     }
 }
@@ -73,12 +73,12 @@ class Tim implements Observer {
 
     Tim(String naziv, Komisija komisija) {
         this.naziv = naziv;
-        ...
+        this.komisija = komisija;
     }
 
     @Override
     public void azuriraj() {
-        ...
+        zapamceniDatum = komisija.vratiDatum();
         System.out.println(naziv + ": " + zapamceniDatum);
     }
 

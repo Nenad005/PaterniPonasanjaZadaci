@@ -22,8 +22,8 @@ package cor.zadatak2;
 public class Client {
     public static void main(String[] args) {
         Handler kraj = new Odbijanje();
-        Handler rukovodilac = new Odobravalac("Rukovodilac", 5000, ...);
-        Handler referent = new Odobravalac("Referent", 1000, ...);
+        Handler rukovodilac = new Odobravalac("Rukovodilac", 5000, kraj);
+        Handler referent = new Odobravalac("Referent", 1000, rukovodilac);
 
         for (int iznos : new int[]{800, 1000, 3000, 5000, 7000}) {
             referent.obradi(iznos);
@@ -46,17 +46,17 @@ class Odobravalac extends Handler {
     int limit;
 
     Odobravalac(String naziv, int limit, Handler sledeci) {
-        ...
+        super(sledeci);
         this.naziv = naziv;
         this.limit = limit;
     }
 
     @Override
     void obradi(int iznos) {
-        if (...) {
+        if (iznos <= limit) {
             System.out.println(naziv + " odobrava " + iznos);
-        } else if (...) {
-            ...
+        } else if (sledeci != null) {
+            sledeci.obradi(iznos);
         }
     }
 }

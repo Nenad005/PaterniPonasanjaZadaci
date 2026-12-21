@@ -17,9 +17,9 @@ package cor.zadatak1;
 public class Client {
     public static void main(String[] args) {
         Handler a = new Prijem(null);
-        Handler b = new Provera(...);
-        Handler c = new Evidencija(...);
-        ...
+        Handler b = new Provera(a);
+        Handler c = new Evidencija(b);
+        c.obradi();
     }
 }
 
@@ -31,15 +31,15 @@ class Handler {
     }
 
     void obradi() {
-        if (...) {
-            ...
+        if (sledeci != null) {
+            sledeci.obradi();
         }
     }
 }
 
 class Prijem extends Handler {
     Prijem(Handler sledeci) {
-        ...
+        super(sledeci);
     }
 
     @Override
@@ -56,7 +56,7 @@ class Provera extends Handler {
 
     @Override
     void obradi() {
-        ...
+        super.obradi();
         System.out.println("Zahtev je proveren.");
     }
 }
@@ -68,7 +68,7 @@ class Evidencija extends Handler {
 
     @Override
     void obradi() {
-        ...
+        super.obradi();
         System.out.println("Zahtev je evidentiran.");
     }
 }

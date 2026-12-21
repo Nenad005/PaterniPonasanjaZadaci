@@ -19,9 +19,9 @@ package strategy.zadatak1;
  */
 public class Client {
     public static void main(String[] args) {
-        Porudzbina porudzbina = new Porudzbina(...);
+        Porudzbina porudzbina = new Porudzbina(new StandardnaDostava());
         System.out.println("Standardna: " + porudzbina.cenaDostave(3));
-        ...
+        porudzbina.postaviDostavu(new BrzaDostava());
         System.out.println("Brza: " + porudzbina.cenaDostave(3));
     }
 }
@@ -33,14 +33,14 @@ interface Dostava {
 class StandardnaDostava implements Dostava {
     @Override
     public int izracunaj(int kilogrami) {
-        return ...;
+        return 200 + 50 * kilogrami;
     }
 }
 
 class BrzaDostava implements Dostava {
     @Override
     public int izracunaj(int kilogrami) {
-        return ...;
+        return 400 + 100 * kilogrami;
     }
 }
 
@@ -48,14 +48,14 @@ class Porudzbina {
     Dostava dostava;
 
     Porudzbina(Dostava dostava) {
-        ...
+        this.dostava = dostava;
     }
 
     void postaviDostavu(Dostava dostava) {
-        ...
+        this.dostava = dostava;
     }
 
     int cenaDostave(int kilogrami) {
-        return ...;
+        return dostava.izracunaj(kilogrami);
     }
 }

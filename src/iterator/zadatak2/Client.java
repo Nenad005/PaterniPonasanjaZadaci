@@ -45,7 +45,7 @@ class Nazivi {
     private final String[] elementi = {"Adapter", "Composite", "Proxy"};
 
     Iterator napraviIterator() {
-        return ...;
+        return new ObrnutiIterator(this);
     }
 
     int brojElemenata() {
@@ -69,26 +69,26 @@ class ObrnutiIterator implements Iterator {
     int indeks;
 
     ObrnutiIterator(Nazivi kolekcija) {
-        ...
+        this.kolekcija = kolekcija;
     }
 
     @Override
     public void prvi() {
-        ...
+        indeks = kolekcija.brojElemenata() - 1;
     }
 
     @Override
     public void sledeci() {
-        ...
+        indeks--;
     }
 
     @Override
     public boolean imaJos() {
-        return ...;
+        return indeks >= 0;
     }
 
     @Override
     public String tekuci() {
-        return ...;
+        return kolekcija.element(indeks);
     }
 }

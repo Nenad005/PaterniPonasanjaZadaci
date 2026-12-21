@@ -1,12 +1,19 @@
 # PaterniVezbanje
 
-Jedan NetBeans projekat, **22 nezavisna zadatka za svih 11 paterna ponašanja**. **Rešenja nisu uključena.**
+Jedan NetBeans projekat, **22 rešena zadatka za svih 11 paterna ponašanja**.
+
+## Grane
+
+- **`zadaci`** — podrazumevana grana, zadaci sa prazninama `...`, bez rešenja.
+- **`resenja`** — ova grana, svi zadaci su dopunjeni i mogu da se pokrenu.
+
+Zahtevi i pitanja u komentarima ostavljeni su kao originalni tekst zadataka.
 
 ## Kako da vežbaš
 
 1. U panelu **Projects → PaterniVezbanje → Source Packages** otvori paket i njegov `Client.java`.
 2. Pročitaj zahtev i očekivani ispis u komentaru na vrhu.
-3. Dopuni sva mesta sa `...` u tom fajlu.
+3. Uporedi rešenje sa zadatkom na grani `zadaci` i isprati tok poziva.
 4. Desni klik na fajl → **Run File**.
 5. Uporedi ispis sa zadatim i objasni tok poziva.
 
@@ -37,10 +44,9 @@ Jedan NetBeans projekat, **22 nezavisna zadatka za svih 11 paterna ponašanja**.
 
 ## Važno
 
-- Menjaj samo mesta označena sa **`...`**, kao u profesorovim zadacima.
-- Programi se **namerno ne kompajliraju dok ne dopuniš praznine**. Crvene oznake u editoru su očekivane.
-- **Run File** kompajlira samo izabrani fajl, pa nedovršeni zadaci u drugim paketima ne blokiraju rešeni zadatak.
-- **Build Project** pokušava da kompajlira sve zadatke i neće uspeti dok nisu svi dopunjeni.
+- Rešenja dopunjavaju mesta **`...`** iz originalnih zadataka, bez promene test-podataka i očekivanog ispisa.
+- **Run File** kompajlira i pokreće samo izabrani fajl.
+- **Build Project** sada može da kompajlira svih 22 rešenja.
 - **Run Project** podrazumevano pokreće COR-1. Za ostale zadatke koristi **Run File**.
 - Bez GUI-ja, baze i dodatnih biblioteka. Potreban je JDK 17 ili noviji.
 - Izvorna Markdown verzija zadataka ostaje nepromenjena u roditeljskom folderu.

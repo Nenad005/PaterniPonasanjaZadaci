@@ -41,13 +41,13 @@ class Pauziran implements Stanje {
     @Override
     public Stanje pusti() {
         System.out.println("Reprodukcija je pokrenuta.");
-        return ...;
+        return new Reprodukcija();
     }
 
     @Override
     public Stanje pauziraj() {
         System.out.println("Plejer je vec pauziran.");
-        return ...;
+        return this;
     }
 }
 
@@ -55,24 +55,24 @@ class Reprodukcija implements Stanje {
     @Override
     public Stanje pusti() {
         System.out.println("Reprodukcija vec traje.");
-        return ...;
+        return this;
     }
 
     @Override
     public Stanje pauziraj() {
         System.out.println("Reprodukcija je pauzirana.");
-        return ...;
+        return new Pauziran();
     }
 }
 
 class Plejer {
-    Stanje stanje = ...;
+    Stanje stanje = new Pauziran();
 
     void pusti() {
-        ...
+        stanje = stanje.pusti();
     }
 
     void pauziraj() {
-        ...
+        stanje = stanje.pauziraj();
     }
 }

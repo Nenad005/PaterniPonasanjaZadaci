@@ -27,7 +27,7 @@ public class Client {
 
 abstract class Razvoj {
     final String koraciRazvoja() {
-        return ...;
+        return izborStrategije() + "; " + izborMetode() + "; " + izborModela();
     }
 
     abstract String izborStrategije();
@@ -43,7 +43,7 @@ class JavaTim extends Razvoj {
 
     @Override
     String izborMetode() {
-        return ...;
+        return "Larman";
     }
 
     @Override
@@ -55,7 +55,7 @@ class JavaTim extends Razvoj {
 class VBTim extends Razvoj {
     @Override
     String izborStrategije() {
-        return ...;
+        return "Test driven";
     }
 
     @Override
@@ -65,6 +65,6 @@ class VBTim extends Razvoj {
 
     @Override
     String izborModela() {
-        return ...;
+        return "iterativno-inkrementalni.";
     }
 }

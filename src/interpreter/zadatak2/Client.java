@@ -30,7 +30,7 @@ public class Client {
                 new Literal("Ukljuci"), new Literal("lampu"));
         Izraz iskljuci = new Sekvenca(
                 new Literal("Iskljuci"), new Literal("lampu"));
-        Izraz zahtev = ...;
+        Izraz zahtev = new Izbor(ukljuci, iskljuci);
 
         String[] poruke = {
             "Ukljuci lampu", "Iskljuci lampu",
@@ -76,7 +76,7 @@ class Sekvenca implements Izraz {
         if (delovi.length != 2) {
             return false;
         }
-        return ...;
+        return prvi.interpretiraj(delovi[0]) && drugi.interpretiraj(delovi[1]);
     }
 }
 
@@ -85,11 +85,12 @@ class Izbor implements Izraz {
     Izraz desni;
 
     Izbor(Izraz levi, Izraz desni) {
-        ...
+        this.levi = levi;
+        this.desni = desni;
     }
 
     @Override
     public boolean interpretiraj(String kontekst) {
-        return ...;
+        return levi.interpretiraj(kontekst) || desni.interpretiraj(kontekst);
     }
 }

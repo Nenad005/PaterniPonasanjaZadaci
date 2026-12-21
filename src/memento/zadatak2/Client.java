@@ -54,18 +54,18 @@ class Editor {
     }
 
     Snimak sacuvaj() {
-        return ...;
+        return new Snimak(tekst);
     }
 
     void vrati(Snimak snimak) {
-        ...
+        tekst = snimak.tekst;
     }
 
     static final class Snimak {
         private final String tekst;
 
         private Snimak(String tekst) {
-            ...
+            this.tekst = tekst;
         }
     }
 }
@@ -79,14 +79,14 @@ class Istorija {
     }
 
     void sacuvaj() {
-        ...
+        snimci.push(editor.sacuvaj());
     }
 
     void ponisti() {
-        if (...) {
+        if (snimci.isEmpty()) {
             System.out.println("Nema sacuvanih stanja.");
             return;
         }
-        ...
+        editor.vrati(snimci.pop());
     }
 }

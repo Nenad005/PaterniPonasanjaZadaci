@@ -50,7 +50,7 @@ class Knjiga implements Publikacija {
 
     @Override
     public void prihvati(Posetilac posetilac) {
-        ...
+        posetilac.poseti(this);
     }
 }
 
@@ -63,7 +63,7 @@ class Casopis implements Publikacija {
 
     @Override
     public void prihvati(Posetilac posetilac) {
-        ...
+        posetilac.poseti(this);
     }
 }
 
@@ -72,12 +72,12 @@ class SabiranjeCena implements Posetilac {
 
     @Override
     public void poseti(Knjiga knjiga) {
-        ...
+        ukupno += knjiga.cena;
     }
 
     @Override
     public void poseti(Casopis casopis) {
-        ...
+        ukupno += casopis.cena;
     }
 }
 
@@ -87,12 +87,12 @@ class BrojanjePublikacija implements Posetilac {
 
     @Override
     public void poseti(Knjiga knjiga) {
-        ...
+        knjige++;
     }
 
     @Override
     public void poseti(Casopis casopis) {
-        ...
+        casopisi++;
     }
 }
 
@@ -103,7 +103,7 @@ class Knjizara {
 
     void obidji(Posetilac posetilac) {
         for (Publikacija publikacija : publikacije) {
-            ...
+            publikacija.prihvati(posetilac);
         }
     }
 }

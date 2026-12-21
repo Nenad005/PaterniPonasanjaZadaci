@@ -40,11 +40,11 @@ class Dijalog implements Posrednik {
 
     @Override
     public void potvrdi() {
-        String ime = ...;
-        if (...) {
+        String ime = polje.procitaj().trim();
+        if (ime.isEmpty()) {
             poruka.prikazi("Unesi ime.");
         } else {
-            ...
+            poruka.prikazi("Zdravo, " + ime + "!");
         }
     }
 }
@@ -85,10 +85,10 @@ class Poruka extends Komponenta {
 
 class Dugme extends Komponenta {
     Dugme(Posrednik posrednik) {
-        ...
+        super(posrednik);
     }
 
     void klik() {
-        ...
+        posrednik.potvrdi();
     }
 }

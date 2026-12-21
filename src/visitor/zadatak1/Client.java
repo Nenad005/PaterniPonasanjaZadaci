@@ -45,7 +45,7 @@ abstract class Element {
 class Strategija extends Element {
     @Override
     void prihvati(Posetilac posetilac) {
-        ...
+        posetilac.poseti(this);
     }
 
     @Override
@@ -57,7 +57,7 @@ class Strategija extends Element {
 class Metoda extends Element {
     @Override
     void prihvati(Posetilac posetilac) {
-        ...
+        posetilac.poseti(this);
     }
 
     @Override
@@ -69,24 +69,24 @@ class Metoda extends Element {
 class JavaTim implements Posetilac {
     @Override
     public void poseti(Strategija strategija) {
-        ...
+        strategija.odgovoran = "Ana";
     }
 
     @Override
     public void poseti(Metoda metoda) {
-        ...
+        metoda.odgovoran = "Marko";
     }
 }
 
 class VBTim implements Posetilac {
     @Override
     public void poseti(Strategija strategija) {
-        ...
+        strategija.odgovoran = "Ivana";
     }
 
     @Override
     public void poseti(Metoda metoda) {
-        ...
+        metoda.odgovoran = "Petar";
     }
 }
 
@@ -95,7 +95,7 @@ class Ponuda {
 
     void odrediOdgovorne(Posetilac posetilac) {
         for (Element element : elementi) {
-            ...
+            element.prihvati(posetilac);
             System.out.println(element.opis());
         }
     }

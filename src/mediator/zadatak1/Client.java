@@ -18,7 +18,7 @@ package mediator.zadatak1;
 public class Client {
     public static void main(String[] args) {
         Sef sef = new SefLaboratorije();
-        Koordinator koordinator = new Koordinator(...);
+        Koordinator koordinator = new Koordinator(sef);
         System.out.println(koordinator.pripremiCelinu());
     }
 }
@@ -36,17 +36,17 @@ class SefLaboratorije implements Sef {
 
     @Override
     public String pripremiGUI() {
-        return ...;
+        return gui.pripremiDeo();
     }
 
     @Override
     public String pripremiLogiku() {
-        return ...;
+        return logika.pripremiDeo();
     }
 
     @Override
     public String pripremiBazu() {
-        return ...;
+        return baza.pripremiDeo();
     }
 }
 
@@ -62,11 +62,11 @@ abstract class ClanTima {
 
 class Koordinator extends ClanTima {
     Koordinator(Sef sef) {
-        ...
+        super(sef);
     }
 
     String pripremiCelinu() {
-        return ...;
+        return sef.pripremiGUI() + " | " + sef.pripremiLogiku() + " | " + sef.pripremiBazu();
     }
 
     @Override

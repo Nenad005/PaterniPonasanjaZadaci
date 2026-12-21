@@ -17,12 +17,12 @@ package command.zadatak2;
 public class Client {
     public static void main(String[] args) {
         Lampa lampa = new Lampa();
-        Command ukljuci = new UkljuciLampu(...);
-        Command iskljuci = new IskljuciLampu(...);
+        Command ukljuci = new UkljuciLampu(lampa);
+        Command iskljuci = new IskljuciLampu(lampa);
 
         Dugme dugme = new Dugme(ukljuci);
         dugme.pritisni();
-        ...
+        dugme.postaviKomandu(iskljuci);
         dugme.pritisni();
     }
 }
@@ -39,11 +39,11 @@ class Dugme {
     }
 
     void postaviKomandu(Command command) {
-        ...
+        this.command = command;
     }
 
     void pritisni() {
-        ...
+        command.izvrsi();
     }
 }
 
@@ -56,7 +56,7 @@ class UkljuciLampu implements Command {
 
     @Override
     public void izvrsi() {
-        ...
+        lampa.ukljuci();
     }
 }
 
@@ -69,7 +69,7 @@ class IskljuciLampu implements Command {
 
     @Override
     public void izvrsi() {
-        ...
+        lampa.iskljuci();
     }
 }
 

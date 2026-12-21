@@ -25,7 +25,7 @@ package interpreter.zadatak1;
  */
 public class Client {
     public static void main(String[] args) {
-        Izraz pravilo = new Sekvenca(..., ...);
+        Izraz pravilo = new Sekvenca(new Literal("Tim"), new Jezik());
         String[] poruke = {
             "Tim Java", "Tim VB", "Tim Python",
             "Tim Java danas", "Tim  Java"
@@ -50,14 +50,14 @@ class Literal implements Izraz {
 
     @Override
     public boolean interpretiraj(String kontekst) {
-        return ...;
+        return tekst.equals(kontekst);
     }
 }
 
 class Jezik implements Izraz {
     @Override
     public boolean interpretiraj(String kontekst) {
-        return ...;
+        return kontekst.equals("Java") || kontekst.equals("VB");
     }
 }
 
@@ -73,9 +73,9 @@ class Sekvenca implements Izraz {
     @Override
     public boolean interpretiraj(String kontekst) {
         String[] delovi = kontekst.split(" ", -1);
-        if (...) {
+        if (delovi.length != 2) {
             return false;
         }
-        return ...;
+        return prvi.interpretiraj(delovi[0]) && drugi.interpretiraj(delovi[1]);
     }
 }

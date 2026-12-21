@@ -66,16 +66,16 @@ class JavaTim {
     Strategija strategija;
 
     void postaviBudzet(int budzet) {
-        if (...) {
-            strategija = ...;
-        } else if (...) {
-            strategija = ...;
+        if (budzet <= 500) {
+            strategija = new OsnovnaStrategija();
+        } else if (budzet <= 1000) {
+            strategija = new ProgramskaDokumentacija();
         } else {
-            strategija = ...;
+            strategija = new ProjektnaDokumentacija();
         }
     }
 
     void prikaziPlan() {
-        ...
+        strategija.prikazi();
     }
 }

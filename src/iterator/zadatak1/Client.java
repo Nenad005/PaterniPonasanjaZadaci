@@ -24,12 +24,12 @@ package iterator.zadatak1;
 public class Client {
     public static void main(String[] args) {
         Kolekcija kolekcija = new Brojevi();
-        Iterator iterator = ...;
+        Iterator iterator = kolekcija.napraviIterator();
         System.out.println("Stavke:");
         iterator.prvi();
-        while (...) {
+        while (iterator.imaJos()) {
             System.out.println(iterator.tekuci());
-            ...
+            iterator.sledeci();
         }
     }
 }
@@ -55,7 +55,7 @@ class Brojevi extends Kolekcija {
 
     @Override
     Iterator napraviIterator() {
-        return ...;
+        return new IteratorBrojeva(this);
     }
 }
 
@@ -76,21 +76,21 @@ class IteratorBrojeva implements Iterator {
 
     @Override
     public void prvi() {
-        ...
+        indeks = 0;
     }
 
     @Override
     public void sledeci() {
-        ...
+        indeks++;
     }
 
     @Override
     public boolean imaJos() {
-        return ...;
+        return indeks < kolekcija.brojElemenata();
     }
 
     @Override
     public int tekuci() {
-        return ...;
+        return kolekcija.element(indeks);
     }
 }

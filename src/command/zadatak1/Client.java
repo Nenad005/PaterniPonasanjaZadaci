@@ -20,7 +20,7 @@ public class Client {
 
     Client() {
         receiver = new Receiver();
-        command = ...;
+        command = new PosaljiPonudu(receiver);
     }
 
     Command vratiKomandu() {
@@ -29,7 +29,7 @@ public class Client {
 
     public static void main(String[] args) {
         Client client = new Client();
-        Invoker invoker = new Invoker(...);
+        Invoker invoker = new Invoker(client.vratiKomandu());
         invoker.izvrsi();
     }
 }
@@ -42,12 +42,12 @@ class PosaljiPonudu implements Command {
     Receiver receiver;
 
     PosaljiPonudu(Receiver receiver) {
-        ...
+        this.receiver = receiver;
     }
 
     @Override
     public void izvrsi() {
-        ...
+        receiver.posalji();
     }
 }
 
@@ -59,7 +59,7 @@ class Invoker {
     }
 
     void izvrsi() {
-        ...
+        command.izvrsi();
     }
 }
 

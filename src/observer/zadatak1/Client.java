@@ -28,8 +28,8 @@ public class Client {
         OglasnaTabla tabla = new OglasnaTabla();
         Observer javaTim = new Tim("Java tim");
         Observer vbTim = new Tim("VB tim");
-        ...
-        ...
+        tabla.dodaj(javaTim);
+        tabla.dodaj(vbTim);
         tabla.postaviRok("20.12.");
         tabla.postaviRok("25.12.");
     }
@@ -44,17 +44,17 @@ class OglasnaTabla {
     private String rok;
 
     void dodaj(Observer observer) {
-        ...
+        posmatraci.add(observer);
     }
 
     void postaviRok(String rok) {
-        ...
+        this.rok = rok;
         obavesti();
     }
 
     void obavesti() {
         for (Observer observer : posmatraci) {
-            ...
+            observer.azuriraj(rok);
         }
     }
 }
@@ -69,7 +69,7 @@ class Tim implements Observer {
 
     @Override
     public void azuriraj(String rok) {
-        ...
+        zapamceniRok = rok;
         System.out.println(naziv + ": rok je " + zapamceniRok);
     }
 }

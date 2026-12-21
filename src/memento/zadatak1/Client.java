@@ -47,11 +47,12 @@ class Ponuda {
     }
 
     Snimak napraviSnimak() {
-        return ...;
+        return new Snimak(naziv, meseci);
     }
 
     void vratiSnimak(Snimak snimak) {
-        ...
+        naziv = snimak.naziv;
+        meseci = snimak.meseci;
     }
 
     static final class Snimak {
@@ -59,7 +60,8 @@ class Ponuda {
         private final int meseci;
 
         private Snimak(String naziv, int meseci) {
-            ...
+            this.naziv = naziv;
+            this.meseci = meseci;
         }
     }
 }
@@ -73,10 +75,10 @@ class Uprava {
     }
 
     void sacuvaj() {
-        ...
+        snimak = ponuda.napraviSnimak();
     }
 
     void vrati() {
-        ...
+        ponuda.vratiSnimak(snimak);
     }
 }

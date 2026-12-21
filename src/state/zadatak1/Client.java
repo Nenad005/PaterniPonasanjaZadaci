@@ -38,7 +38,7 @@ class Neobradjena implements Stanje {
     @Override
     public Stanje obradi() {
         System.out.println("Ponuda je obradjena.");
-        return ...;
+        return new Obradjena();
     }
 }
 
@@ -46,7 +46,7 @@ class Obradjena implements Stanje {
     @Override
     public Stanje obradi() {
         System.out.println("Ponuda je vec obradjena.");
-        return ...;
+        return this;
     }
 }
 
@@ -54,7 +54,7 @@ class Nepostojeca implements Stanje {
     @Override
     public Stanje obradi() {
         System.out.println("Ponuda ne postoji.");
-        return ...;
+        return this;
     }
 }
 
@@ -62,18 +62,18 @@ class Ponuda {
     Stanje stanje;
 
     Ponuda() {
-        stanje = ...;
+        stanje = new Neobradjena();
     }
 
     void postaviStanje(Stanje stanje) {
-        if (...) {
-            this.stanje = ...;
+        if (stanje != null) {
+            this.stanje = stanje;
         } else {
-            this.stanje = ...;
+            this.stanje = new Nepostojeca();
         }
     }
 
     void obradi() {
-        ...
+        stanje = stanje.obradi();
     }
 }

@@ -38,9 +38,9 @@ public class Client {
 abstract class Napitak {
     final void pripremi() {
         zagrejVodu();
-        ...
-        if (...) {
-            ...
+        dodajOsnovu();
+        if (zeliDodatak()) {
+            dodajDodatak();
         }
         posluzi();
     }
@@ -53,7 +53,7 @@ abstract class Napitak {
     abstract void dodajDodatak();
 
     boolean zeliDodatak() {
-        return ...;
+        return true;
     }
 
     void posluzi() {
@@ -86,6 +86,6 @@ class Caj extends Napitak {
 
     @Override
     boolean zeliDodatak() {
-        return ...;
+        return false;
     }
 }
