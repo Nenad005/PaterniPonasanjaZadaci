@@ -1,5 +1,7 @@
 # PaterniVezbanje
 
+Za praćenje napretka i svoje beleške koristi [**Progres i beleške**](Paterni%20ponasanja%20-%20Progres%20i%20beleske.md) — checklistu za svih 11 paterna.
+
 Jedan NetBeans projekat, **22 rešena zadatka za svih 11 paterna ponašanja**.
 
 ## Grane
