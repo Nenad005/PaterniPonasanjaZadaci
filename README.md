@@ -2,11 +2,14 @@
 
 Za praćenje napretka i svoje beleške koristi [**Progres i beleške**](Paterni%20ponasanja%20-%20Progres%20i%20beleske.md) — checklistu za svih 11 paterna.
 
-Jedan NetBeans projekat, **22 nezavisna zadatka za svih 11 paterna ponašanja**. **Rešenja nisu uključena.**
+Jedan NetBeans projekat: **22 ranije vežbe + 9 profesorovih zadataka iz PDF-a**. **Rešenja nisu uključena.**
+
+Profesorovi zadaci označeni su kao **prof-ZXXX1** i nalaze se u paketima `prof.*`.
+Pogledaj [spisak i napomene o izvorniku](PROFESOROVI_ZADACI.md), posebno za Observer i treći scenario Template Method zadatka.
 
 ## Kako da vežbaš
 
-1. U panelu **Projects → PaterniVezbanje → Source Packages** otvori paket i njegov `Client.java`.
+1. U panelu **Projects → PaterniVezbanje → Source Packages** otvori paket i njegov `Client.java` ili profesorov `ZXXX1.java`.
 2. Pročitaj zahtev i očekivani ispis u komentaru na vrhu.
 3. Dopuni sva mesta sa `...` u tom fajlu.
 4. Desni klik na fajl → **Run File**.
