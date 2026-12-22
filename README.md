@@ -2,7 +2,10 @@
 
 Za praćenje napretka i svoje beleške koristi [**Progres i beleške**](Paterni%20ponasanja%20-%20Progres%20i%20beleske.md) — checklistu za svih 11 paterna.
 
-Jedan NetBeans projekat, **22 rešena zadatka za svih 11 paterna ponašanja**.
+Jedan NetBeans projekat: **22 rešene ranije vežbe + 9 rešenih profesorovih zadataka iz PDF-a**.
+
+Profesorovi zadaci označeni su kao **prof-ZXXX1** i nalaze se u paketima `prof.*`.
+Pogledaj [spisak i napomene o izvorniku](PROFESOROVI_ZADACI.md), posebno tehničke ispravke Observer-a i pretpostavku za treći scenario Template Method zadatka.
 
 ## Grane
 
@@ -13,7 +16,7 @@ Zahtevi i pitanja u komentarima ostavljeni su kao originalni tekst zadataka.
 
 ## Kako da vežbaš
 
-1. U panelu **Projects → PaterniVezbanje → Source Packages** otvori paket i njegov `Client.java`.
+1. U panelu **Projects → PaterniVezbanje → Source Packages** otvori paket i njegov `Client.java` ili profesorov `ZXXX1.java`.
 2. Pročitaj zahtev i očekivani ispis u komentaru na vrhu.
 3. Uporedi rešenje sa zadatkom na grani `zadaci` i isprati tok poziva.
 4. Desni klik na fajl → **Run File**.
@@ -46,9 +49,9 @@ Zahtevi i pitanja u komentarima ostavljeni su kao originalni tekst zadataka.
 
 ## Važno
 
-- Rešenja dopunjavaju mesta **`...`** iz originalnih zadataka, bez promene test-podataka i očekivanog ispisa.
+- Rešenja dopunjavaju mesta **`...`**; izuzeci i pretpostavke za profesorove zadatke dokumentovani su u [napomenama](PROFESOROVI_ZADACI.md).
 - **Run File** kompajlira i pokreće samo izabrani fajl.
-- **Build Project** sada može da kompajlira svih 22 rešenja.
+- **Build Project** sada može da kompajlira svih 31 rešenje.
 - **Run Project** podrazumevano pokreće COR-1. Za ostale zadatke koristi **Run File**.
 - Bez GUI-ja, baze i dodatnih biblioteka. Potreban je JDK 17 ili noviji.
 - Izvorna Markdown verzija zadataka ostaje nepromenjena u roditeljskom folderu.
