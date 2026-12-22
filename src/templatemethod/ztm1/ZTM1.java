@@ -1,9 +1,9 @@
-package prof.ztm1;
+package templatemethod.ztm1;
 
 import java.util.Random;
 
 /*
- * prof-ZTM1 — Template Method
+ * ZTM1 — Template Method
  * Profesorov zadatak iz PDF-a, strane 11–12.
  * @author prof. dr Sinisa Vlajic (izvorni zadatak)
  *

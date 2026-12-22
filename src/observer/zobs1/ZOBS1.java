@@ -1,4 +1,4 @@
-package prof.zobs1;
+package observer.zobs1;
 
 import java.util.ArrayList;
 import java.util.Random;
@@ -6,7 +6,7 @@ import java.util.logging.Level;
 import java.util.logging.Logger;
 
 /*
- * prof-ZOBS1 — Observer
+ * ZOBS1 — Observer
  * Profesorov zadatak iz PDF-a, strane 4–6, proveren prema lokalnom ZOBS1.java.
  *
  * Na svake 2 sekunde stanica meri slučajnu temperaturu od -50 do 50.

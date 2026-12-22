@@ -1,20 +1,20 @@
 # Profesorovi zadaci iz dostavljenog PDF-a
 
-Oznaka **prof-ZXXX1** razlikuje profesorove zadatke od ranijih 22 vežbe.
-U Javi su nazivi paketa `prof.zxxx1`, jer crtica nije dozvoljena u identifikatoru.
+Profesorovi zadaci nalaze se uz odgovarajući patern, u paketu **`zxxx1`**
+umesto `zadatak3`: na primer `cor.zcor1` ili `command.zcomm1`.
 Svaki fajl ima svoj `main`; koristi **Run File**.
 
 | Oznaka | Patern | Fajl | Strane PDF-a |
 |---|---|---|---|
-| prof-ZCOR1 | Chain of Responsibility | [ZCOR1.java](src/prof/zcor1/ZCOR1.java) | 1 |
-| prof-ZCOMM1 | Command | [ZCOMM1.java](src/prof/zcomm1/ZCOMM1.java) | 2 |
-| prof-ZITR1 | Iterator | [ZITR1.java](src/prof/zitr1/ZITR1.java) | 3 |
-| prof-ZOBS1 | Observer | [ZOBS1.java](src/prof/zobs1/ZOBS1.java) | 4–6 |
-| prof-ZSTR1 | Strategy | [ZSTR1.java](src/prof/zstr1/ZSTR1.java) | 7–9 |
-| prof-ZST1 | State | [ZST1.java](src/prof/zst1/ZST1.java) | 10 |
-| prof-ZTM1 | Template Method | [ZTM1.java](src/prof/ztm1/ZTM1.java) | 11–12 |
-| prof-ZMEM1 | Memento | [ZMEM1.java](src/prof/zmem1/ZMEM1.java) | 13 |
-| prof-ZVS1 | Visitor | [ZVS1.java](src/prof/zvs1/ZVS1.java) | 14–16 |
+| ZCOR1 | Chain of Responsibility | [ZCOR1.java](src/cor/zcor1/ZCOR1.java) | 1 |
+| ZCOMM1 | Command | [ZCOMM1.java](src/command/zcomm1/ZCOMM1.java) | 2 |
+| ZITR1 | Iterator | [ZITR1.java](src/iterator/zitr1/ZITR1.java) | 3 |
+| ZOBS1 | Observer | [ZOBS1.java](src/observer/zobs1/ZOBS1.java) | 4–6 |
+| ZSTR1 | Strategy | [ZSTR1.java](src/strategy/zstr1/ZSTR1.java) | 7–9 |
+| ZST1 | State | [ZST1.java](src/state/zst1/ZST1.java) | 10 |
+| ZTM1 | Template Method | [ZTM1.java](src/templatemethod/ztm1/ZTM1.java) | 11–12 |
+| ZMEM1 | Memento | [ZMEM1.java](src/memento/zmem1/ZMEM1.java) | 13 |
+| ZVS1 | Visitor | [ZVS1.java](src/visitor/zvs1/ZVS1.java) | 14–16 |
 
 ## Izvori i prilagođavanje
 

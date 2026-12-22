@@ -1,9 +1,9 @@
-package prof.zvs1;
+package visitor.zvs1;
 
 import java.util.ArrayList;
 
 /*
- * prof-ZVS1 — Visitor
+ * ZVS1 — Visitor
  * @author prof. dr Sinisa Vlajic (izvorni zadatak)
  * Profesorov zadatak iz PDF-a, strane 14–16.
  * Dopuniti mesta ... kako bi se dobio ispis:
