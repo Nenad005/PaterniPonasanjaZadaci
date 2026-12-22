@@ -1,7 +1,7 @@
-package prof.zcomm1;
+package command.zcomm1;
 
 /*
- * prof-ZCOMM1 — Command
+ * ZCOMM1 — Command
  * Profesorov zadatak iz dostavljenog PDF-a, strana 2.
  * Dodati kod na mestima ... kako bi se dobila poruka:
  * Danas je lep dan.

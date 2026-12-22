@@ -4,7 +4,7 @@ Za praćenje napretka i svoje beleške koristi [**Progres i beleške**](Paterni%
 
 Jedan NetBeans projekat: **22 rešene ranije vežbe + 9 rešenih profesorovih zadataka iz PDF-a**.
 
-Profesorovi zadaci označeni su kao **prof-ZXXX1** i nalaze se u paketima `prof.*`.
+Profesorovi zadaci su uz odgovarajuće paterne: npr. `cor.zcor1`, `command.zcomm1` i `observer.zobs1`. Umesto `zadatak3`, paket nosi profesorovu oznaku `zxxx1`.
 Pogledaj [spisak i napomene o izvorniku](PROFESOROVI_ZADACI.md), posebno tehničke ispravke Observer-a i pretpostavku za treći scenario Template Method zadatka.
 
 ## Grane

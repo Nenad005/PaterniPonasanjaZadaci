@@ -1,7 +1,7 @@
-package prof.zmem1;
+package memento.zmem1;
 
 /*
- * prof-ZMEM1 — Memento
+ * ZMEM1 — Memento
  * Profesorov zadatak iz PDF-a, strana 13.
  * Dopuniti mesta ... kako bi se dobio ispis:
  * Stanje: prvo stanje

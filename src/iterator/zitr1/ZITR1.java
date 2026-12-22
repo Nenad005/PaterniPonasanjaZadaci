@@ -1,7 +1,7 @@
-package prof.zitr1;
+package iterator.zitr1;
 
 /*
- * prof-ZITR1 — Iterator
+ * ZITR1 — Iterator
  * Profesorov zadatak iz dostavljenog PDF-a, strana 3 (oznaka RZITR1).
  * Dodati kod na mestima ... kako bi se dobio ispis:
  * Items:

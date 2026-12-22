@@ -1,7 +1,7 @@
-package prof.zst1;
+package state.zst1;
 
 /*
- * prof-ZST1 — State
+ * ZST1 — State
  * Profesorov zadatak iz PDF-a, strana 10.
  * @author prof. dr Sinisa Vlajic (izvorni zadatak, 05.12.2017)
  *

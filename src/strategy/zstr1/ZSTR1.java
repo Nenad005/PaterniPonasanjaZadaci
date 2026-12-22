@@ -1,4 +1,4 @@
-package prof.zstr1;
+package strategy.zstr1;
 
 import java.util.AbstractCollection;
 import java.util.AbstractList;
@@ -14,7 +14,7 @@ import java.util.TreeSet;
 import java.util.Vector;
 
 /*
- * prof-ZSTR1 — Strategy
+ * ZSTR1 — Strategy
  * Profesorov zadatak iz PDF-a, strane 7–9 (glavna klasa u izvorniku: RZSTR1).
  * Dopuniti kod na mestima ... kako bi različite kolekcije mogle
  * da sortiraju stringove korišćenjem Strategy paterna.

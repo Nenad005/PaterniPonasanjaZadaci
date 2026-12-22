@@ -1,7 +1,7 @@
-package prof.zcor1;
+package cor.zcor1;
 
 /*
- * prof-ZCOR1 — Chain of Responsibility
+ * ZCOR1 — Chain of Responsibility
  * Profesorov zadatak iz dostavljenog PDF-a, strana 1.
  * Menjati samo mesta ... tako da ispis bude:
  * Juce je bio oblacan dan.
